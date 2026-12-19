@@ -13,7 +13,11 @@ export default defineStarpodConfig({
   hosts: [
     {
       name: 'Howard',
-      bio: 'Host of The Connected Word.'
+      bio: 'Host of The Connected Word.',
+      img: 'howard-young.jpg',
+      website: 'https://howardyoung.co',
+      twitter: 'https://x.com/howard_o_young',
+      github: 'https://github.com/howardyoung/'
     }
   ],
   platforms: {},
